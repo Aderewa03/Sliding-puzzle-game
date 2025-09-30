@@ -1,0 +1,51 @@
+body {
+    font-family: 'Fredoka', sans-serif;
+    background: linear-gradient(135deg,#a8e6cf,#dcedc1);
+    color: #444;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive board */
+#board {
+    width: 90vw;             /* shrink with viewport */
+    max-width: 360px;        /* never larger than original */
+    aspect-ratio: 1/1;       /* always a square */
+    margin: 20px auto;
+    border: 3vw solid #fff;  /* scale border */
+    border-radius: 4vw;
+    background: #e0f7fa;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Each tile is 1/3 of board width & height */
+#board img {
+    width: calc(33.333% - 2px);
+    height: calc(33.333% - 2px);
+    border: 1px solid #fff;
+    object-fit: cover;
+    transition: transform 0.2s;
+}
+#board img:active {
+    transform: scale(1.05);
+}
+
+#message {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    margin: 15px 0;
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: #555;
+}
+
+#title {
+    width: min(90vw, 400px);
+    height: auto;
+    max-height: 150px;
+}
